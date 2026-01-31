@@ -33,7 +33,7 @@ Key analyses included in the Tableau workbook:
 
 ## Files in Repository
 - `Indian Airlines Analysis.twbx` – Packaged Tableau workbook containing all dashboards and data
-- 'Data_tab.csv' - csv dataset file used for analysis
+- 'airlines_tab.csv' - csv dataset file used for analysis
 
 ## How to Use
 1. Download the `.twbx` file
